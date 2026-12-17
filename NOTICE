@@ -1,0 +1,30 @@
+CALLS-EN
+Saruwatari-Saito Lab, The University of Tokyo, 2026.
+
+This dataset contains synthetic speech and machine-translated text. No line was spoken by a human.
+
+Text
+- English translation derived from the CALLS (STUDIES-2) corpus text, (c) the CALLS authors
+  (Y. Saito, E. Iimori, S. Takamichi, K. Tachibana, H. Saruwatari), licensed CC BY-SA 4.0.
+  https://sython.org/Corpus/STUDIES-2/
+- Slur terms in lexicon/slurs_en.tsv come from HurtLex 1.2 (Bassignana, Basile, Patti 2018),
+  licensed CC BY-NC-SA 4.0. https://github.com/valeriobasile/hurtlex
+- Sentences in hvb_paired/ come from HarperValleyBank (Gridspace), licensed CC BY 4.0.
+
+Audio generated with IndexTTS-2 (bilibili)
+- bilibili Model Use License Agreement; a copy is in licenses/bilibili-Model-Use-License-IndexTTS-2.txt.
+- Any modifications made to the original model in this Derivative Work are not endorsed, warranted,
+  or guaranteed by the original right-holder of the original model, and the original right-holder
+  disclaims all liability related to this Derivative Work.
+
+Audio generated with Higgs Audio v3 (Boson AI)
+- Boson Higgs TTS 3 is licensed under the Boson Higgs TTS 3 Research and Non-Commercial License,
+  Copyright (c) Boson AI USA, Inc. All Rights Reserved.
+- Built with Higgs TTS 3 licensed from Boson AI USA, Inc. A copy of the licence is in licenses/Higgs-TTS-3-LICENSE.txt.
+
+Audio generated with Gemini 3.8 Flash TTS (Google)
+- Generated through Google Cloud. Google Cloud Service Specific Terms and the Google Generative AI
+  Prohibited Use Policy apply. Do not use it to develop models similar to or competing with Google's.
+
+Voices
+- All caller and operator voices are synthetic designs or preset TTS voices. None imitates a real person.
