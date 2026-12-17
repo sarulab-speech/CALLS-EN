@@ -17,7 +17,7 @@ Where to find it:
 | | Where |
 |---|---|
 | Text, labels, metadata, documentation, a few sample clips | this GitHub repository: `sarulab-speech/CALLS-EN` |
-| All audio (about 67 h of lines, plus whole calls; about 25 GB) | Hugging Face dataset `sarulab-speech/CALLS-EN` (gated: accept the terms to download) |
+| All audio (about 67 h of lines, plus whole calls; about 27 GB) | a Hugging Face dataset (gated: accept the terms to download). *The upload is in progress; the link will be added here.* |
 
 ## Contents
 
