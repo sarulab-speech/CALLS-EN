@@ -1,7 +1,8 @@
 CALLS-EN
 Saruwatari-Saito Lab, The University of Tokyo, 2026.
 
-This dataset contains synthetic speech and machine-translated text. No line was spoken by a human.
+All recordings in this dataset are synthetic speech; none is a human recording. The English text is
+machine-translated. The Japanese source text (CALLS) and the HVB sentences come from human-made corpora.
 
 Text
 - English translation derived from the CALLS (STUDIES-2) corpus text, (c) the CALLS authors

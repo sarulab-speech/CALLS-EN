@@ -2,7 +2,7 @@
 
 > **Content warning.** The rude versions of the customer lines contain profanity, insults and, in 251 lines, identity-based slurs. They were written on purpose, for research on detecting aggressive callers.
 >
-> **Everything here is machine-made.** The English text was translated by a large language model, and every recording was made by text-to-speech. No line was spoken by a human. The translation and the audio were checked by automatic metrics and AI reviewers. **No native speaker has checked the translation, and nobody has listened to the whole corpus.**
+> **What people made and what machines made.** The Japanese source dialogues (CALLS) were written by people, and the HVB sentences in `hvb_paired/` come from transcripts of real role-played bank calls. Everything else was made by machines: the English translation and the rude rewrites by large language models, the P/A labels by AI, and every recording by text-to-speech. **No recording in this release is human speech.** The translation and the audio were checked by automatic metrics and AI reviewers. One of the authors, who speaks Japanese and English, also checked part of the translation against the Japanese and listened to part of the audio. **Nobody has checked every line or listened to the whole corpus.**
 
 CALLS-EN is an English version of **CALLS** (STUDIES-2), the Japanese corpus of call-center dialogues built at the University of Tokyo (complaint handling and attentive listening). It contains:
 
@@ -16,12 +16,13 @@ Where to find it:
 
 | | Where |
 |---|---|
-| Text, labels, metadata, documentation, a few sample clips | this GitHub repository: `sarulab-speech/CALLS-EN` |
-| All audio (about 67 h of lines, plus whole calls; about 27 GB) | a Hugging Face dataset (gated: accept the terms to download). *The upload is in progress; the link will be added here.* |
+| Text, labels, metadata, documentation, a few sample clips | this GitHub repository: https://github.com/sarulab-speech/CALLS-EN |
+| All audio (about 67 h of lines, plus whole calls; about 27 GB) | Hugging Face dataset https://huggingface.co/datasets/JasonYeYuhe/CALLS-EN (gated: accept the terms to download) |
 
 ## Contents
 
 ```
+FILES.csv                         every published file: where it is (GitHub / HF), size, SHA-256, what it is, split, duration
 text/calls_en_lines.{jsonl,csv}   6,584 lines: ids, role, emotion, Japanese, English, the rude versions, P/A labels, split
 text/rude_rewrites.jsonl          6,601 rude rewrites (mild / strong) with marked edits and slur terms
 metadata/clips.csv                one row per line or rewrite clip in the HF dataset (39,555), with labels and automatic quality scores
@@ -29,9 +30,12 @@ metadata/calls.csv                whole-call audio per TTS (1,420 calls x 3 TTS 
 metadata/caller_casting.csv       which synthetic caller voice plays each call
 lexicon/slurs_en.tsv              the 24 slur terms used (from HurtLex 1.2; CC BY-NC-SA 4.0)
 hvb_paired/texts.jsonl            HVB paired test set: texts, rewrites, AI labels
+hvb_paired/clips.csv              HVB paired test set: one row per clip (1,147), with its text and labels
 samples/                          a few clips to listen to without downloading the dataset
 licenses/                         licence texts of the TTS systems whose outputs are included
 ```
+
+To check a download, compare sizes and SHA-256 hashes with `FILES.csv` (the file does not list itself).
 
 Audio layout on Hugging Face:
 
@@ -152,7 +156,7 @@ This audio was created in part with Boson AI's Higgs Audio (https://www.boson.ai
 
 ## Limitations
 
-- **Machine translation.** It was not checked by a native speaker. Some lines may read unnaturally, and a few meaning errors may remain.
+- **Machine translation.** A person (an author who speaks Japanese and English) checked only part of it. Some lines may read unnaturally, and a few meaning errors may remain.
 - **Automatic labels and scores.** Emotion labels are script labels, P/A labels are AI labels, and quality is measured by automatic models. The anger a clip carries depends on the TTS system (see the table above).
 - **Synthetic speech only.** It does not contain real angry callers, telephone channels other than a simple 8 kHz downsample, overlapping speech or background noise.
 - **Offensive content by design.** The rewrites were written to sound like a rude caller in context. They are not examples of real customers' language.
